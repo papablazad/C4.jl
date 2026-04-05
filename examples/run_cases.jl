@@ -23,8 +23,8 @@
 import Pkg
 
 const EXAMPLES_DIR = @__DIR__
-const REPO_ROOT = normpath(joinpath(EXAMPLES_DIR, ".."))
-const TEST_ENV = joinpath(REPO_ROOT, "test")
+const REPO_ROOT    = normpath(joinpath(EXAMPLES_DIR, ".."))
+const TEST_ENV     = joinpath(REPO_ROOT, "test")
 
 Pkg.activate(TEST_ENV; io=devnull)
 
