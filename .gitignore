@@ -1,3 +1,6 @@
 *.db
 *.lp
 .DS_Store
+*.db.wal
+*.json
+Manifest.toml
